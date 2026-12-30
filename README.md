@@ -28,6 +28,18 @@ Senior Systems Engineer with over 16 years of experience building scalable web a
 
 ---
 
+### ⭐ Featured React & Node Projects
+
+🚗 [**Truck**](https://github.com/mcada01/truck): React Native, NestJS, PostgreSQL, Stripe
+
+✅ [**Task Manager**](https://github.com/mcada01/task-manager-react-nestjs): React 18, NestJS, PostgreSQL, JWT
+
+💬 [**Real-time Chat**](https://github.com/mcada01/ChatInRealTime): Node.js, Express, Socket.IO, MongoDB
+
+📝 **MERN Notes:** [front end](https://github.com/mcada01/MERN-stack---frontend) and [back end](https://github.com/mcada01/MERN-stack---backend)
+
+---
+
 ### 🛠️ Tech Stack & Tools
 
 **Frontend & Languages:**
