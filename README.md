@@ -17,7 +17,7 @@ Medellín, Colombia 🇨🇴
 ### 🚀 About Me
 Senior Systems Engineer with over 16 years of experience building scalable web applications. Specialized in Full Stack and Frontend development (React, Angular, Node.js, TypeScript). Proven track record in project estimation, optimizing delivery times, establishing software quality standards, and end-to-end web deployment.
 
-- 🔭 **Focus:** Frontend Architecture, UI/UX Implementation & Full Stack Web Solutions & AI Agents
+- 🔭 **Focus:** Frontend Architecture, UI/UX Implementation, Full Stack Web Solutions & AI Agents
 - ⚡ **Strengths:** Project estimation accuracy, clean code practices, and deployment optimization
 - 💬 **Ask me about:** JavaScript, TypeScript, React, Angular, Node.js & Web Development
 - 📫 **Contact:** mcada01@yahoo.com.mx | [LinkedIn Profile](https://www.linkedin.com/in/melissa-cadavid-pel%C3%A1ez-845a4033/)
