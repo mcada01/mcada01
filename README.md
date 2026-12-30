@@ -17,7 +17,7 @@ Medellín, Colombia 🇨🇴
 ### 🚀 About Me
 Senior Systems Engineer with over 16 years of experience building scalable web applications. Specialized in Full Stack and Frontend development (React, Angular, Node.js, TypeScript). Proven track record in project estimation, optimizing delivery times, establishing software quality standards, and end-to-end web deployment.
 
-- 🔭 **Focus:** Frontend Architecture, UI/UX Implementation & Full Stack Web Solutions
+- 🔭 **Focus:** Frontend Architecture, UI/UX Implementation & Full Stack Web Solutions & AI Agents
 - ⚡ **Strengths:** Project estimation accuracy, clean code practices, and deployment optimization
 - 💬 **Ask me about:** JavaScript, TypeScript, React, Angular, Node.js & Web Development
 - 📫 **Contact:** mcada01@yahoo.com.mx | [LinkedIn Profile](https://www.linkedin.com/in/melissa-cadavid-pel%C3%A1ez-845a4033/)
@@ -39,6 +39,12 @@ Senior Systems Engineer with over 16 years of experience building scalable web a
 💬 [**Real-time Chat**](https://github.com/mcada01/ChatInRealTime): Node.js, Express, Socket.IO, MongoDB
 
 📝 **MERN Notes:** [front end](https://github.com/mcada01/MERN-stack---frontend) and [back end](https://github.com/mcada01/MERN-stack---backend)
+
+---
+
+### 🤖 AI & Agents
+
+🧠 [**AI Agents Playground**](https://github.com/mcada01/ai-agents-playground): Node.js, TypeScript, Claude API, RAG with pgvector, tool-using agents
 
 ---
 
