@@ -2,7 +2,7 @@
 # Hi, I'm Melissa Cadavid Peláez 👋
 ### Senior Systems Engineer | Full Stack & Frontend Developer (+16 years of experience)
 
-Medellín, Colombia 🇨🇴
+Medellín, Colombia <img src="https://flagcdn.com/24x18/co.png" alt="Colombian flag" width="24" height="18">
 
 ---
 
