@@ -42,6 +42,12 @@ Senior Systems Engineer with over 16 years of experience building scalable web a
 
 ---
 
+### 📊 Data & Automation
+
+📈 [**Bakery Dashboard**](https://github.com/mcada01/powerbi-dashboard): Power BI, Power Query, DAX
+
+---
+
 ### 🛠️ Tech Stack & Tools
 
 **Frontend & Languages:**
