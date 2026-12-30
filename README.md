@@ -6,7 +6,7 @@ Medellín, Colombia 🇨🇴
 
 ---
 
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/mcada01) [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/melissa-cadavid-845a4033/) [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:mcada0183@gmail.com) [![Outlook](https://img.shields.io/badge/-Outlook-0078D4?style=flat&logo=Microsoft-Outlook&logoColor=white)](mailto:mcada01@hotmail.com) [![Yahoo](https://img.shields.io/badge/-Yahoo-0078D4?style=flat&logo=Yahoo&logoColor=white)](mailto:mcada01@yahoo.com.mx)
+[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/mcada01) [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/melissa-cadavid-pel%C3%A1ez-845a4033/) [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:mcada0183@gmail.com) [![Outlook](https://img.shields.io/badge/-Outlook-0078D4?style=flat&logo=Microsoft-Outlook&logoColor=white)](mailto:mcada01@hotmail.com) [![Yahoo](https://img.shields.io/badge/-Yahoo-0078D4?style=flat&logo=Yahoo&logoColor=white)](mailto:mcada01@yahoo.com.mx)
 
 &nbsp;
 
@@ -34,6 +34,8 @@ Senior Systems Engineer with over 16 years of experience building scalable web a
 
 ✅ [**Task Manager**](https://github.com/mcada01/task-manager-react-nestjs): React 18, NestJS, PostgreSQL, JWT
 
+📚 [**Library**](https://github.com/mcada01/library-react-nestjs): React 17, NestJS, PostgreSQL, Redux-Saga
+
 💬 [**Real-time Chat**](https://github.com/mcada01/ChatInRealTime): Node.js, Express, Socket.IO, MongoDB
 
 📝 **MERN Notes:** [front end](https://github.com/mcada01/MERN-stack---frontend) and [back end](https://github.com/mcada01/MERN-stack---backend)
@@ -59,4 +61,3 @@ Senior Systems Engineer with over 16 years of experience building scalable web a
 **Tools & Version Control:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-
