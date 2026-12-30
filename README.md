@@ -46,6 +46,8 @@ Senior Systems Engineer with over 16 years of experience building scalable web a
 
 📈 [**Bakery Dashboard**](https://github.com/mcada01/powerbi-dashboard): Power BI, Power Query, DAX
 
+🧮 [**Loan Simulator**](https://github.com/mcada01/excel-loan-simulator): Excel, VBA
+
 ---
 
 ### 🛠️ Tech Stack & Tools
